@@ -1,0 +1,59 @@
+.nav-item{
+    margin-left: 40px;
+    border-radius: 10px;
+   
+}
+.nav-item:hover{
+    background-color: tomato;
+}
+.footer{
+    margin-top: 20px;
+}
+.rounded-5{
+    border-radius: 40px;
+}
+.progress {
+    margin-top: 10px;
+    color: black;
+}
+.progress-bar{
+    color: black;
+    height: auto;
+    font-size: medium;
+
+}
+.cards:hover .bi-filetype-html{
+    background-color: rgb(157, 211, 233);
+
+}
+.bi-arrow-right{
+    transition: 0.5s ease;
+}
+.cards:hover .hover{
+    transform: translateX(15px);
+}
+.info-hover a{
+    transition: .5s ease;
+}
+.info-hover:hover a{
+    transform: translate(5px, -5px);
+}
+.icons{
+    background-color: rgb(214, 241, 243);
+    color: rgb(70, 153, 231);
+    transition: .5s ease;
+}
+
+.card-hover:hover .icons{
+    background-color: rgb(80, 174, 228);
+    color: #fff;
+}
+.bi-arrow-right-short{
+    transition: .5s ease;
+}
+.card-hover:hover .bi-arrow-right-short{
+    transform: translateX(5px);
+}
+.card-hover:hover{
+    filter: drop-shadow(2px 2px 2px rgb(182, 210, 247));
+}
